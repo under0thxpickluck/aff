@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お知らせ | AFF Student Organization</title>
+  <meta name="description" content="AFF Student Organizationのお知らせ・活動記録・ニュースの一覧です。">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .filter-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+    .filter-btn {
+      padding: 8px 20px;
+      border-radius: 99px;
+      font-size: .85rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1.5px solid var(--border);
+      background: #fff;
+      color: var(--text-mid);
+      transition: all var(--transition);
+    }
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--green-dark);
+      color: #fff;
+      border-color: var(--green-dark);
+    }
+
+    .news-card {
+      background: #fff;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      padding: 28px 32px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      transition: all var(--transition);
+      cursor: pointer;
+    }
+    .news-card:hover {
+      box-shadow: var(--shadow-md);
+      border-color: rgba(31,92,67,.2);
+      transform: translateX(4px);
+    }
+    .news-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .news-card-date {
+      font-family: var(--font-en);
+      font-size: .82rem;
+      color: var(--text-light);
+      min-width: 88px;
+      padding-top: 3px;
+      flex-shrink: 0;
+    }
+    .news-card-main {}
+    .news-card-title {
+      font-size: .97rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 6px;
+      line-height: 1.5;
+    }
+    .news-card-body {
+      font-size: .87rem;
+      color: var(--text-mid);
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="nav-placeholder"></div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-content">
+        <div class="breadcrumb">
+          <a href="index.html">ホーム</a>
+          <span class="sep">›</span>
+          <span>お知らせ</span>
+        </div>
+        <h1>お知らせ・活動記録</h1>
+        <p>AFFの最新情報・活動報告・募集情報をお届けします。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWS LIST ============ -->
+  <section class="section">
+    <div class="container">
+      <div style="max-width:820px;">
+
+        <!-- Filter -->
+        <div class="filter-bar fade-up">
+          <button class="filter-btn active" data-filter="all">すべて</button>
+          <button class="filter-btn" data-filter="news">お知らせ</button>
+          <button class="filter-btn" data-filter="recruit">募集</button>
+          <button class="filter-btn" data-filter="project">プロジェクト</button>
+          <button class="filter-btn" data-filter="report">活動報告</button>
+        </div>
+
+        <!-- News items -->
+        <div class="news-list">
+
+          <div class="news-card fade-up" data-cat="news">
+            <span class="news-card-date">2026.05.11</span>
+            <div>
+              <span class="news-cat cat-news" style="margin-bottom:8px;display:inline-block;">お知らせ</span>
+              <div class="news-card-title">AFF 公式ホームページを公開しました</div>
+              <div class="news-card-body">
+                AFF Student Organizationの公式ウェブサイトを公開しました。活動内容・メンバー募集・団体情報など、随時更新していきます。
+              </div>
+            </div>
+          </div>
+
+          <div class="news-card fade-up" data-cat="recruit">
+            <span class="news-card-date">2026.05.10</span>
+            <div>
+              <span class="news-cat cat-recruit" style="margin-bottom:8px;display:inline-block;">募集</span>
+              <div class="news-card-title">メンバー募集を開始しました — 経験不問・学部問わず歓迎</div>
+              <div class="news-card-body">
+                AFFでは創設メンバーを募集しています。食品ロスや環境問題に興味があれば、専門知識は不要です。各種プロジェクトで活動するメンバーを学部・学年問わず歓迎します。
+              </div>
+            </div>
+          </div>
+
+          <div class="news-card fade-up" data-cat="project">
+            <span class="news-card-date">2026.05.08</span>
+            <div>
+              <span class="news-cat cat-project" style="margin-bottom:8px;display:inline-block;">プロジェクト</span>
+              <div class="news-card-title">食品ロス削減プロジェクトの準備を開始しました</div>
+              <div class="news-card-body">
+                フードドライブ実施に向けた具体的な準備を開始しました。連携先の開拓・食品回収の仕組みづくりなど、一緒に進めてくれるメンバーを募集しています。
+              </div>
+            </div>
+          </div>
+
+          <div class="news-card fade-up" data-cat="news">
+            <span class="news-card-date">2026.05.05</span>
+            <div>
+              <span class="news-cat cat-news" style="margin-bottom:8px;display:inline-block;">お知らせ</span>
+              <div class="news-card-title">AFF Student Organization が発足しました</div>
+              <div class="news-card-body">
+                食品ロス削減・環境保全・地域連携を目的とする学生団体 AFF Student Organization が正式に発足しました。学生の力で、身近な環境問題から変えていくことを目指して活動を開始します。
+              </div>
+            </div>
+          </div>
+
+          <div class="news-card fade-up" data-cat="recruit">
+            <span class="news-card-date">2026.05.01</span>
+            <div>
+              <span class="news-cat cat-recruit" style="margin-bottom:8px;display:inline-block;">募集</span>
+              <div class="news-card-title">協力・協賛してくださる団体・企業を募集しています</div>
+              <div class="news-card-body">
+                AFFでは、食品ロス削減や環境保全活動にご協力いただける企業・団体・地域の方々を募集しています。余剰食品の提供・活動場所・広報協力・イベント共同開催など、様々な形でのご支援をお待ちしています。
+              </div>
+            </div>
+          </div>
+
+          <div class="news-card fade-up" data-cat="project">
+            <span class="news-card-date">2026.04.28</span>
+            <div>
+              <span class="news-cat cat-project" style="margin-bottom:8px;display:inline-block;">プロジェクト</span>
+              <div class="news-card-title">2026年度 年間活動計画を策定しました</div>
+              <div class="news-card-body">
+                5月〜12月の年間活動スケジュールを策定しました。詳細は「AFFについて」ページの年間活動計画をご覧ください。計画に対する進捗は定期的にお知らせで報告します。
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Pagination placeholder -->
+        <div style="margin-top:48px;text-align:center;color:var(--text-light);font-size:.88rem;" class="fade-up">
+          活動が増えるにつれ、記録をこちらに更新していきます。
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SNS ============ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="text-center fade-up" style="margin-bottom:40px;">
+        <span class="section-label">Follow Us</span>
+        <h2 class="section-title">SNSでも情報を発信中</h2>
+        <p class="section-sub" style="margin:0 auto;">
+          HPの更新だけでなく、日々の活動や準備の様子もSNSで発信しています。フォローしてください。
+        </p>
+      </div>
+      <div style="display:flex;justify-content:center;gap:16px;flex-wrap:wrap;" class="fade-up">
+        <a href="https://www.instagram.com/aff.by.26?igsh=MWh2eHpsa2dqemI4cg%3D%3D&utm_source=qr" class="btn btn-primary" style="gap:10px;" target="_blank" rel="noopener">📷 &nbsp;Instagramをフォロー</a>
+        <a href="#" class="btn btn-outline" style="gap:10px;">💬 &nbsp;LINEに参加する</a>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Filter buttons
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const newsCards  = document.querySelectorAll('.news-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        newsCards.forEach(card => {
+          const show = filter === 'all' || card.dataset.cat === filter;
+          card.style.display = show ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
